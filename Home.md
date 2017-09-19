@@ -8,7 +8,7 @@ Welcome to the hyper-v-setup-guide-win-10-pro wiki!
    * First , check for if the Virtualization is enabled in the host OS.
          Task Manager -> CPU
 
-![](https://user-images.githubusercontent.com/15665941/30595960-edb4b0d6-9d7c-11e7-8349-64a21feb42ba.JPG)
+![Windows 10 Birtualization](https://user-images.githubusercontent.com/15665941/30595960-edb4b0d6-9d7c-11e7-8349-64a21feb42ba.JPG)
    *  If virtualization is disabled , it can be enabled with System BIOS mode as the software has BIOS-level Hardware           
       Virtualization support with minimum 4GB RAM.
 	
