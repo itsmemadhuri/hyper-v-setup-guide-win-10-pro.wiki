@@ -1,8 +1,8 @@
 Welcome to the hyper-v-setup-guide-win-10-pro wiki!
 
-**Pre-requisites** 
-* As it Windows 10 Pro edition 64 bit .Hyper-V is not compatible on Windows 10 Home Edition Pack.
-* Minimum 4GB RAM
+**Pre-requisites with host machine** 
+* Windows 10 Pro edition 64 bit .Hyper-V is not compatible on Windows 10 Home Edition Pack.
+* Minimum 4GB RAM 
 
 **1.  Pre-configurations**
    * First , check for if the Virtualization is enabled in the host OS.
